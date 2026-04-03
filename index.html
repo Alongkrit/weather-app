@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="app">
+
+  <h1>🌦️ Weather App</h1>
+
+  <div class="search-row">
+    <input type="text" id="city-input" placeholder="Enter city name..." value="London" />
+    <button onclick="fetchWeather()">Search</button>
+  </div>
+
+  <div class="error"  id="error-msg"></div>
+  <div class="loading" id="loading-msg">Fetching weather...</div>
+
+  <!-- MAIN CARD -->
+  <div class="card hidden" id="weather-card">
+    <div class="top-row">
+      <div class="city-name" id="city-display"></div>
+      <div class="local-time" id="time-ticker">--:--</div>
+    </div>
+    <div class="local-date" id="local-date"></div>
+    <div class="weather-main">
+      <div class="weather-icon-big" id="main-icon"></div>
+      <div>
+        <div class="temp-big" id="temp-display"></div>
+        <div class="condition" id="condition-display"></div>
+      </div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><div class="metric-label">Humidity</div><div class="metric-value" id="humidity"></div></div>
+      <div class="metric"><div class="metric-label">Wind</div><div class="metric-value" id="wind"></div></div>
+      <div class="metric"><div class="metric-label">Feels like</div><div class="metric-value" id="feels"></div></div>
+      <div class="metric"><div class="metric-label">Visibility</div><div class="metric-value" id="visibility"></div></div>
+    </div>
+  </div>
+
+  <!-- FORECAST CARD -->
+  <div class="card hidden" id="forecast-section">
+    <div class="section-title">5-day forecast</div>
+    <div class="forecast" id="forecast-grid"></div>
+  </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
